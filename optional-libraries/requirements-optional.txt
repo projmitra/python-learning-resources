@@ -1,0 +1,6 @@
+# ProjMitra Python Learning Resources — Optional Industry-Standard Libraries
+# Tested compatible on Python 3.10, 3.11, 3.12, and 3.14
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+scikit-learn>=1.3.0
